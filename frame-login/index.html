@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="strict-origin">
+<meta name="theme-color" content="#101012"><title>Frame · Private gallery</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; script-src 'self' 'sha256-P10hFqP46zh8RvYo51to3dT7c0Yd0qxENaEq/EKdQvc=' https://www.gstatic.com https://apis.google.com https://accounts.google.com; frame-src https://*.firebaseapp.com https://accounts.google.com https://apis.google.com; img-src 'self' data: https://*.googleapis.com; style-src 'unsafe-inline'; connect-src https://*.googleapis.com https://*.firebaseapp.com; form-action https://frame-viewer.jongreenofficial.chatgpt.site">
+<style>
+*{box-sizing:border-box}html{color-scheme:dark;background:#101012}
+body{margin:0;color:#f9f9fb;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;min-height:100vh;min-height:100svh;display:grid;grid-template-rows:auto 1fr auto;-webkit-font-smoothing:antialiased}
+header{display:flex;align-items:center;padding:20px clamp(22px,4vw,70px);gap:10px;border-bottom:1px solid #29292d;font-size:26px;font-weight:700;letter-spacing:-1px}
+header svg{width:35px;height:35px}
+main{display:grid;place-items:center;padding:40px 20px 75px}
+section{text-align:center;width:min(390px,100%)}
+.art{position:relative;isolation:isolate;margin:0 auto 44px;width:158px;height:134px}
+.art b{position:absolute;inset:13px 19px 4px;overflow:hidden;border:5px solid #323237;border-radius:13px;box-shadow:0 6px 15px #0003}
+.art b:first-child{background:linear-gradient(130deg,#ad9ee4,#4b3c6c);transform:translate(-22px,-1px) rotate(-16deg)}
+.art b:nth-child(2){background:linear-gradient(150deg,#448985,#a1d9cb);transform:translate(17px,-5px) rotate(14deg)}
+.art b:nth-child(3){background:linear-gradient(#ff825a,#ffca94 80%);transform:translateY(10px) rotate(-2deg);border-color:#e6ded3}
+.art b:nth-child(3):before{position:absolute;content:"";width:32px;height:32px;border-radius:100%;top:16px;right:20px;background:#ffebbc}
+.art b:nth-child(3):after{position:absolute;content:"";width:128px;height:90px;left:-60px;bottom:-50px;background:#793a35;box-shadow:55px -28px #bf5b43;transform:rotate(34deg);border-radius:22px}
+.art>svg{width:52px;height:52px;position:absolute;right:-1px;bottom:-16px;border-radius:50%;border:4px solid #101012;background:#303034;padding:11px}
+h1{font-size:clamp(30px,6vw,39px);letter-spacing:-.05em;line-height:1.1;margin:0 0 16px}
+p{margin:0 auto 29px;line-height:1.5;font-size:16px;max-width:325px;color:#b6b6c0}
+button,a{display:inline-flex;align-items:center;justify-content:center;gap:13px;background:white;color:#1f1f23;font-size:16px;font-weight:600;border:0;padding:15px 30px;min-height:52px;border-radius:13px;cursor:pointer;text-decoration:none;width:100%;max-width:310px}
+button:disabled{cursor:progress;opacity:.7}
+button:focus-visible,a:focus-visible{outline:3px solid #ff895e;outline-offset:5px}
+button:hover,a:hover{background:#efeff0}button svg{width:20px;height:20px}
+#msg{margin:20px auto 0;font-size:14px;min-height:23px;color:#f8b8a4}
+footer{text-align:center;color:#96969f;padding:22px 10px;font-size:14px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 42 42" fill="none"><path d="M8.6 33.3 2.4 12.8A4.1 4.1 0 0 1 5.1 7.7l19.5-5.9a4 4 0 0 1 5.1 2.7l.9 3H15a7.7 7.7 0 0 0-7.7 7.7v13.7Z" fill="#ff875d"/><rect x="10.4" y="10.6" width="29.3" height="28.2" rx="5" fill="#ff875d"/><circle cx="30.9" cy="18.7" r="3" fill="#151417"/><path d="m14.3 31.3 7.8-8.7a1.8 1.8 0 0 1 2.6 0l10.9 11.7H16.1c-1.8 0-2.6-1.9-1.8-3Z" fill="#151417"/></svg>
+Frame</header>
+<main><section><div class="art" aria-hidden="true"><b></b><b></b><b></b><svg viewBox="0 0 24 24" fill="none" stroke="#fafafa" stroke-width="2"><rect x="4" y="10" width="16" height="12" rx="3"/><path d="M7 10V7a5 5 0 0 1 10 0v3"/></svg></div>
+<h1>Private gallery</h1><p>Sign in with an approved Google account to view and download photos.</p>
+<button id="google" type="button" disabled >
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22.6 12.3c0-.7 0-1.4-.2-2H12v4h5.9a5.1 5.1 0 0 1-2.2 3.4v2.7h3.5c2.2-2 3.4-4.7 3.4-8.1" fill="#4285F4"/><path d="M12 23c3 0 5.5-1 7.2-2.6l-3.5-2.7c-1 .7-2.2 1-3.7 1a6.6 6.6 0 0 1-6.2-4.6H2.2v2.8C4 20.5 7.7 23 12 23" fill="#34A853"/><path d="M5.8 14.1a6.8 6.8 0 0 1 0-4.2V7.1H2.2a11 11 0 0 0 0 9.8l3.6-2.8" fill="#FBBC05"/><path d="M12 5.3c1.6 0 3.1.5 4.2 1.6l3.2-3.1A10.6 10.6 0 0 0 12 1 11 11 0 0 0 2.2 7.1l3.6 2.8c.9-2.7 3.3-4.6 6.2-4.6" fill="#EA4335"/></svg>
+<span>Continue with Google</span></button>
+<a href="https://frame-viewer.jongreenofficial.chatgpt.site/" id="restart" hidden>Start again</a>
+<p id="msg" role="status"></p>
+</section></main><footer>Frame &nbsp;·&nbsp; Private photo library</footer>
+<script type="module">const gateway='https://frame-viewer.jongreenofficial.chatgpt.site';
+const state=location.hash.slice(1);
+const config={"apiKey":"AIzaSyAM-yGDbkDPLUdUI-NdHsCUm5vhlXG0Z3M","authDomain":"world-cup-league-2026.firebaseapp.com","projectId":"world-cup-league-2026","appId":"1:253099908614:web:782fd709ac8f7056fe6d87"};
+const btn=document.getElementById('google'),msg=document.getElementById('msg'),restart=document.getElementById('restart');
+const problem=(text)=>{btn.hidden=true;restart.hidden=false;msg.textContent=text};
+if(!/^[A-Za-z0-9_-]{43}$/.test(state)){
+  location.replace(gateway+'/');
+}else{
+  history.replaceState(null,'',location.pathname);
+  try{
+    const [app,auth]=await Promise.all([
+      import('https://www.gstatic.com/firebasejs/12.1.0/firebase-app.js'),
+      import('https://www.gstatic.com/firebasejs/12.1.0/firebase-auth.js')
+    ]);
+    const client=auth.initializeAuth(app.initializeApp(config,'frame-private'),{
+      persistence:auth.inMemoryPersistence,popupRedirectResolver:auth.browserPopupRedirectResolver
+    });
+    const provider=new auth.GoogleAuthProvider();
+    provider.setCustomParameters({prompt:'select_account'});
+    btn.disabled=false;
+    btn.onclick=async()=>{
+      btn.disabled=true;msg.textContent='Choose a Google account to continue.';
+      try{
+        const result=await auth.signInWithPopup(client,provider);
+        const token=await result.user.getIdToken();
+        await auth.signOut(client);
+        msg.textContent='Verifying access…';
+        const form=document.createElement('form');form.action=gateway+'/session/google';
+        form.method='post';form.target='_self';form.autocomplete='off';
+        for(const [name,value] of Object.entries({token,state})){
+          const field=document.createElement('input');field.type='hidden';field.name=name;field.value=value;form.append(field);
+        }
+        document.body.append(form);
+        window.addEventListener('pagehide',()=>form.remove(),{once:true});
+        form.submit();
+      }catch(err){
+        btn.disabled=false;
+        if(err.code==='auth/popup-blocked')msg.textContent='Allow pop-ups for this site and try again.';
+        else if(err.code==='auth/popup-closed-by-user'||err.code==='auth/cancelled-popup-request')msg.textContent='Sign-in canceled. Choose an account to try again.';
+        else if(err.code==='auth/unauthorized-domain')problem('Google sign-in is not enabled for this address yet.');
+        else msg.textContent='Could not connect to Google. Please try again.';
+      }
+    };
+  }catch{problem('Google sign-in could not load. Check your connection and try again.')}
+}
+window.addEventListener('pageshow',e=>{if(e.persisted)location.replace(gateway+'/')});
+
+</script>
+</body></html>
